@@ -1,228 +1,43 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Tee Off the Fun</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#063c32">
+<meta name="description" content="Welcome to Putt Bay. Every putt is like paradise. A tropical family mini golf concept created for an FBLA project.">
+<title>Putt Bay | Every Putt Is Like Paradise</title>
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-body{
-    font-family: "Inter", Arial, sans-serif;
-    background:#ffffff;
-    color:#111111;
-    line-height:1.6;
-}
-
-.container{
-    width:90%;
-    max-width:900px;
-    margin:auto;
-}
-
-.hero{
-    height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
-    padding:20px;
-}
-
-.hero h1{
-    font-size:4rem;
-    font-weight:700;
-    margin-bottom:16px;
-}
-
-.hero p{
-    max-width:600px;
-    margin:0 auto 32px;
-    color:#666;
-    font-size:1.1rem;
-}
-
-.button{
-    display:inline-block;
-    padding:14px 32px;
-    background:#2E7D32;
-    color:white;
-    text-decoration:none;
-    border-radius:50px;
-    transition:0.3s ease;
-}
-
-.button:hover{
-    background:#256428;
-}
-
-.features{
-    padding:100px 0;
-}
-
-.feature{
-    padding:32px 0;
-    border-bottom:1px solid #eee;
-}
-
-.feature h2{
-    font-size:1.25rem;
-    margin-bottom:8px;
-}
-
-.feature p{
-    color:#666;
-}
-
-.cta{
-    text-align:center;
-    padding:100px 20px;
-}
-
-.cta h2{
-    margin-bottom:12px;
-    font-size:2rem;
-}
-
-.cta p{
-    color:#666;
-    margin-bottom:30px;
-}
-
-footer{
-    text-align:center;
-    padding:60px 20px;
-    border-top:1px solid #eee;
-}
-
-.footer-title{
-    font-weight:600;
-    margin-bottom:16px;
-}
-
-.disclaimer{
-    max-width:700px;
-    margin:auto;
-    color:#888;
-    font-size:0.85rem;
-    line-height:1.7;
-}
+:root{--ink:#113b32;--deep:#063c32;--green:#166a50;--sand:#fff8e9;--sun:#f5c94e;--muted:#52695f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--sand);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}a{color:inherit}a:focus-visible{outline:3px solid #e5a500;outline-offset:4px}.wrap{max-width:1120px;padding:0 24px;margin:auto}
+header{background:#053e33;color:white}.nav{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:16px 0;flex-wrap:wrap}.brand{font-weight:900;letter-spacing:.09em;text-decoration:none;font-size:1.25rem}.navlinks{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.navlinks a{text-decoration:none;font-size:.92rem}.navlinks a:hover{text-decoration:underline}
+.hero{background:linear-gradient(120deg,#053e33 0%,#12634f 60%,#197c88 100%);color:white;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.2fr .85fr;align-items:center;gap:52px;min-height:610px;padding-top:68px;padding-bottom:75px}.eyebrow{color:#ffe084;text-transform:uppercase;letter-spacing:.24em;font-size:.75rem;font-weight:800}.hero h1{font-size:clamp(3.7rem,7.5vw,6.5rem);line-height:.98;letter-spacing:-.065em;margin:18px 0 20px}.hero .tagline{font-size:clamp(1.3rem,2.8vw,2rem);font-weight:700;line-height:1.3;color:#ffe28a}.hero p{max-width:525px}.hero-art{background:#002b22;border-radius:50%;padding:9px;box-shadow:0 22px 85px #001f1980}.hero-art img{display:block;width:100%;border-radius:50%;aspect-ratio:1;object-fit:contain}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:29px}.btn{display:inline-block;text-decoration:none;border-radius:100px;padding:13px 23px;font-weight:800;font-size:.94rem;transition:transform .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--sun);color:#18362b}.btn-secondary{border:1px solid #d7f0db;color:white}.btn-dark{background:var(--deep);color:#fff}
+section{scroll-margin-top:28px}.section{padding:84px 0}.section-head{max-width:670px;margin-bottom:38px}.kicker{font-size:.77rem;letter-spacing:.18em;text-transform:uppercase;color:#29725e;font-weight:800}.section h2{font-size:clamp(2rem,4vw,3.15rem);letter-spacing:-.05em;line-height:1.12;margin:12px 0}.section-head p,.feature p,.post p,.callout p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.feature{background:#fff;min-height:207px;padding:28px;border:1px solid #e1e8dd;border-radius:18px}.feature .num{color:#bf8a19;font-size:.85rem;font-weight:800}.feature h3{font-size:1.17rem;line-height:1.2;margin:22px 0 9px}.feature p{font-size:.93rem;margin:0}
+.band{background:#fff0ce;padding:36px 0;border-top:1px solid #f2d999;border-bottom:1px solid #f2d999}.band .wrap{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.band h2{font-size:1.65rem;margin:0}.band p{margin:5px 0 0;color:#715c32}
+.posts{background:#eef8f2}.post{background:white;border-radius:16px;padding:26px;border:1px solid #d9e9dc}.post .label{font-size:.76rem;letter-spacing:.12em;color:#29725e;font-weight:800;text-transform:uppercase}.post h3{margin:14px 0 10px;font-size:1.2rem}.post p{font-size:.94rem}.post .tags{font-size:.79rem;color:#176e59;font-weight:700}
+.callout{text-align:center;max-width:740px;margin:auto}.callout p{margin-bottom:26px}.small{font-size:.9rem}footer{background:var(--deep);color:#f1fff5;padding:42px 0}footer .foot{display:flex;gap:26px;justify-content:space-between;flex-wrap:wrap}footer .fine{max-width:700px;font-size:.82rem;color:#d4e2dc;margin:12px 0 0}footer a{color:#ffe28a}
+@media(max-width:780px){.hero-grid{grid-template-columns:1fr;gap:25px;padding-top:48px;padding-bottom:58px;min-height:0}.hero-art{max-width:360px;justify-self:center;grid-row:1}.hero h1{font-size:4rem}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section{padding:62px 0}}@media(max-width:520px){.wrap{padding:0 18px}.navlinks{gap:14px}.grid{grid-template-columns:1fr}.hero h1{font-size:3.6rem}.hero-art{max-width:285px}.feature{min-height:0}.brand{font-size:1.1rem}}
 </style>
 </head>
 <body>
-
-<section class="hero">
-    <div class="container">
-        <h1>Tee Off the Fun</h1>
-
-        <p>
-            A family mini golf destination built for unforgettable outings,
-            featuring great food, refreshing drinks, children's golf carts,
-            birthday party reservations, and entertainment for every age.
-        </p>
-
-        <a href="https://www.fbla.org/high-school/"
-           class="button"
-           target="_blank"
-           rel="noopener noreferrer">
-           Plan Your First Round
-        </a>
-    </div>
-</section>
-
-<section class="features">
-    <div class="container">
-
-        <div class="feature">
-            <h2>Mini Golf Experience</h2>
-            <p>
-                An engaging course designed for families, friends,
-                and groups looking for fun competition.
-            </p>
-        </div>
-
-        <div class="feature">
-            <h2>Drink Bar</h2>
-            <p>
-                Enjoy specialty beverages and refreshments before,
-                during, or after your round.
-            </p>
-        </div>
-
-        <div class="feature">
-            <h2>Restaurant Options</h2>
-            <p>
-                Multiple dining choices featuring a variety of cuisines
-                to satisfy every guest.
-            </p>
-        </div>
-
-        <div class="feature">
-            <h2>Children's Golf Carts</h2>
-            <p>
-                Younger guests can enjoy a unique mini golf experience
-                with carts built just for them.
-            </p>
-        </div>
-
-        <div class="feature">
-            <h2>Birthday Celebrations</h2>
-            <p>
-                Reserve the perfect space for birthdays,
-                family gatherings, and special events.
-            </p>
-        </div>
-
-        <div class="feature">
-            <h2>Child Care Services</h2>
-            <p>
-                A family-friendly environment designed to help parents
-                relax while everyone enjoys the day.
-            </p>
-        </div>
-
-    </div>
-</section>
-
-<section class="cta">
-    <div class="container">
-        <h2>Grand Opening Coming Soon</h2>
-
-        <p>
-            Follow along for exclusive promotions, upcoming events,
-            and opening day announcements.
-        </p>
-
-        <a href="https://www.fbla.org/high-school/"
-           class="button"
-           target="_blank"
-           rel="noopener noreferrer">
-           Plan Your First Round
-        </a>
-    </div>
-</section>
-
-<footer>
-
-    <div class="footer-title">
-        Tee Off the Fun
-    </div>
-
-    <div class="disclaimer">
-        This website was created as a fictional business concept for a
-        Future Business Leaders of America (FBLA) competition project.
-        Tee Off the Fun is not a real business. All branding,
-        services, promotional materials, and website content were created
-        solely for educational and competitive purposes as part of an FBLA
-        social media marketing campaign.
-    </div>
-
-</footer>
-
+<header><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="#home">PUTT BAY</a><div class="navlinks"><a href="#experience">Experience</a><a href="#opening">Grand Opening</a><a href="#instagram">Instagram Series</a></div></nav></header>
+<main>
+<section id="home" class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">A family mini golf paradise</div><h1>Putt Bay.</h1><div class="tagline">Every putt is like paradise.</div><p>Escape the ordinary and discover a tropical-inspired destination for mini golf, amazing food, refreshing drinks, and unforgettable family moments.</p><div class="actions"><a class="btn btn-primary" href="#experience">Explore Putt Bay</a><a class="btn btn-secondary" href="#opening">Grand Opening</a></div></div><div class="hero-art"><img src="logo.png" alt="Putt Bay logo showing a palm tree, tropical sunset, golf green, ball and flag" width="680" height="651"></div></div></section>
+<section class="section" id="experience"><div class="wrap"><div class="section-head"><span class="kicker">The experience</span><h2>More than a round of mini golf.</h2><p>There is something for everyone at Putt Bay, from little golfers to birthday crews and relaxing family outings.</p></div><div class="grid">
+<article class="feature"><span class="num">01 / PLAY</span><h3>Tropical Mini Golf</h3><p>Take on a family-friendly course set in paradise-inspired surroundings.</p></article>
+<article class="feature"><span class="num">02 / SIP</span><h3>Drink Bar</h3><p>Cool off with refreshing beverages and tropical-inspired drinks.</p></article>
+<article class="feature"><span class="num">03 / DINE</span><h3>Food for Everyone</h3><p>Explore restaurant options with a range of cuisines and family favorites.</p></article>
+<article class="feature"><span class="num">04 / RIDE</span><h3>Kids' Mini Carts</h3><p>Little visitors can enjoy a fun cart experience designed with children in mind.</p></article>
+<article class="feature"><span class="num">05 / CELEBRATE</span><h3>Birthday Parties</h3><p>A paradise-themed place for memorable birthdays and group celebrations.</p></article>
+<article class="feature"><span class="num">06 / RELAX</span><h3>Child Care</h3><p>Planned child care services give families more ways to enjoy their visit.</p></article>
+</div></div></section>
+<section class="band" id="opening"><div class="wrap"><div><h2>Paradise is coming soon.</h2><p>Grand opening details and special announcements are on the way.</p></div><a class="btn btn-dark" href="#instagram">See Our Launch Posts</a></div></section>
+<section class="section posts" id="instagram"><div class="wrap"><div class="section-head"><span class="kicker">Instagram campaign</span><h2>A little preview of paradise.</h2><p>Meet the highlights of our grand opening social media series.</p></div><div class="grid">
+<article class="post"><span class="label">Post 01 / Teaser</span><h3>Paradise is almost here.</h3><p>Get ready to tee off somewhere tropical. Putt Bay is bringing family mini golf, food, drinks, and fun together in one place. Grand opening details coming soon.</p><div class="tags">#PuttBay #MiniGolf #GrandOpening</div></article>
+<article class="post"><span class="label">Post 02 / Experiences</span><h3>More than mini golf.</h3><p>Play a round, grab a refreshing drink, choose your favorite food, and make a whole day of it. Every putt is like paradise.</p><div class="tags">#PuttBay #FamilyFun #Paradise</div></article>
+<article class="post"><span class="label">Post 03 / Celebrations</span><h3>Your next celebration, upgraded.</h3><p>From kid-friendly carts to birthday party experiences, Putt Bay is designed for memories worth sharing. Stay tuned for our opening announcement.</p><div class="tags">#PuttBay #BirthdayFun #MiniGolf</div></article>
+</div></div></section>
+<section class="section" id="about"><div class="wrap callout"><span class="kicker">Our story</span><h2>Where every round feels like a getaway.</h2><p>Putt Bay is a fictional tropical mini golf brand developed as an FBLA social media marketing project. Explore the official FBLA High School page to learn about the organization behind the project.</p><a class="btn btn-dark" href="https://www.fbla.org/high-school/" target="_blank" rel="noopener noreferrer">About FBLA High School</a></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>PUTT BAY</strong><div class="small">Every putt is like paradise.</div></div><div><strong>FBLA Project Disclaimer</strong><p class="fine">Putt Bay is a fictional business created for a Future Business Leaders of America (FBLA) educational competition project. It is not an operating mini golf course. All attractions, opening announcements, services, and promotional materials are conceptual. No bookings or purchases are available through this website.</p></div></div></footer>
 </body>
 </html>
